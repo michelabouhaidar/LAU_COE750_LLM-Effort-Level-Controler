@@ -1,0 +1,27 @@
+# Data and recordings
+controller_data/*
+!controller_data/README.md
+!controller_data/build_embeddings.py
+generation_*/data/
+*.jsonl
+*.csv
+*.npy
+*.npz
+
+# Training outputs and models
+rl_training/outputs/
+rl_training/WALKTHROUGH.md
+feature_analysis/outputs/
+report/
+*.pt
+
+# Python and notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local files
+.env
+.env.*
+.venv/
+.claude/
